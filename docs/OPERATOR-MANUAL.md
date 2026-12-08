@@ -5,6 +5,10 @@ For **BEACHCOMBER 0.2.8** on the **M‑VAVE FM‑1**.
 > [!WARNING]
 > Tested on a real FM‑1, but use at your own risk.
 
+## The idea in one minute
+
+<p align="center"><img src="screenshots/boot.png" width="320" alt="The boot screen: four tide pools, one ring per track"></p>
+
 A random arpeggiator washes melodies up like the sea; you pick up the ones you like and keep them on four
 tracks that loop, each at its own length. Turn the ARP off and listen to what you collected.
 
@@ -52,22 +56,6 @@ at the bottom, numbered **1–4** like the knobs on the FM‑1, and a hint on th
 (1–4, chosen with **SELECT**) is the one EDIT, ENV and LFO change, the one the ARP plays through and the one REC
 records into.
 
-<p align="center">
-  <img src="screenshots/home.png" width="240" alt="HOME">
-  <img src="screenshots/arp.png" width="240" alt="ARP">
-  <img src="screenshots/seq.png" width="240" alt="SEQ">
-</p>
-<p align="center">
-  <img src="screenshots/scale.png" width="240" alt="SCALE">
-  <img src="screenshots/edit.png" width="240" alt="EDIT">
-  <img src="screenshots/env.png" width="240" alt="ENV">
-</p>
-<p align="center">
-  <img src="screenshots/lfo.png" width="240" alt="LFO">
-  <img src="screenshots/fx.png" width="240" alt="FX">
-  <img src="screenshots/glo.png" width="240" alt="GLO">
-</p>
-
 ## The panel
 
 | Control | What it does |
@@ -92,6 +80,8 @@ records into.
 
 ## HOME: the mixer
 
+<p align="center"><img src="screenshots/home.png" width="320" alt="HOME: the four tracks, each its engine, level and pan"></p>
+
 Four tide pools, one for each track: its steps in a ring, the one playing in sand, the selected track in a box.
 Under each pool, its mixer: a **fader** (the volume, with its %) and a **balance** line with the pan under it
 (C, L40, R100…).
@@ -104,6 +94,8 @@ Under each pool, its mixer: a **fader** (the volume, with its %) and a **balance
 The keys play the selected track.
 
 ## ARP: sixteen dice
+
+<p align="center"><img src="screenshots/arp.png" width="320" alt="ARP: the sixteen dice as bars, the steps that play lit; CHANGE, LENGTH, RANGE and DENSITY"></p>
 
 The ARP is a loop of up to 16 slots. Each slot holds two dice: **which note**, and **whether it plays**. Every
 step the loop moves on one slot, and sometimes the slot's dice are thrown again. On the screen each column is a
@@ -131,6 +123,8 @@ for a melody that keeps changing slowly.
 
 ## SEQ: four tracks
 
+<p align="center"><img src="screenshots/seq.png" width="320" alt="SEQ: the four tracks and their notes, the selected one boxed; a SHIFT for each"></p>
+
 | | |
 | --- | --- |
 | **REC** on an empty track | Records the ARP from its next step, step by step, until you press REC again (16 steps at most). The track then loops at that length, at the ARP's speed, and **the ARP stops**: now you hear only the tracks. |
@@ -146,6 +140,8 @@ their own lengths: a 7‑step track against a 5‑step track drifts out of step 
 sound, chosen after the recording: EDIT, ENV and LFO change a recorded track at any time.
 
 ## SCALE (the SEL button)
+
+<p align="center"><img src="screenshots/scale.png" width="320" alt="SCALE: the scale's notes on an octave of keys; SCALE and TRANSPOSE"></p>
 
 | | |
 | --- | --- |
@@ -163,6 +159,8 @@ Persian, Oriental, Neapolitan Minor, Neapolitan Major, Enigmatic, Prometheus, Sp
 Raga Marwa. (Pelog is the nearest piano‑key version; the real one sits between the keys.)
 
 ## EDIT: the sound of the selected track
+
+<p align="center"><img src="screenshots/edit.png" width="320" alt="EDIT: the selected track's engine and its wave; ENGINE, PING, BRIGHTNESS and POSITION"></p>
 
 Four engines, each a delay line that rings when something hits it:
 
@@ -196,12 +194,16 @@ the oldest one. A voice that has rung out is freed at once.
 
 ## ENV and LFO
 
+<p align="center"><img src="screenshots/env.png" width="320" alt="ENV: the selected track's envelope; ATTACK, DECAY, SUSTAIN and RELEASE"> <img src="screenshots/lfo.png" width="320" alt="LFO: the selected track's wave; TARGET, WAVE, RATE and DEPTH"></p>
+
 **ENV** (selected track): 1 ATTACK, 2 DECAY, 3 SUSTAIN, 4 RELEASE (up to 2 s).
 
 **LFO** (selected track): 1 TARGET (pitch, volume, brightness, position), 2 WAVE (sine, triangle, square, saw,
 random), 3 RATE (0.1 to 12 Hz), 4 DEPTH.
 
 ## FX: in parallel
+
+<p align="center"><img src="screenshots/fx.png" width="320" alt="FX PARALLEL: DELAY, HALL and CHORUS side by side between IN and OUT"></p>
 
 Delay, hall and chorus each hear the dry sound on their own; none feeds another. The dry sound always passes.
 
@@ -213,6 +215,8 @@ Delay, hall and chorus each hear the dry sound on their own; none feeds another.
 | 4 | **CHORUS** amount |
 
 ## GLO
+
+<p align="center"><img src="screenshots/glo.png" width="320" alt="GLO: the tempo; TEMPO, SWING, MIDI IN and TUNING"></p>
 
 1 **TEMPO** (40–240 BPM), 2 **SWING** (straight to 75%: every second step late), 3 **MIDI IN** channel (OMNI or
 1–16), 4 **TUNING** (±50 cents).
