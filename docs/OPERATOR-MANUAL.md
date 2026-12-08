@@ -3,7 +3,7 @@
 For **BEACHCOMBER 0.2.8** on the **M‑VAVE FM‑1**.
 
 > [!WARNING]
-> **Not tested on a real FM‑1 yet.** BEACHCOMBER has only been tested on a computer and in the online FM‑1 emulator. Install it on your FM‑1 at your own risk, and keep the stock firmware or another firmware ready to flash back.
+> Tested on a real FM‑1, but use at your own risk.
 
 A random arpeggiator washes melodies up like the sea; you pick up the ones you like and keep them on four
 tracks that loop, each at its own length. Turn the ARP off and listen to what you collected.
